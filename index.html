@@ -1,5 +1,6 @@
 <!doctype html>
-<html lang="fr"><head>
+<html lang="fr">
+<head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Logiciel d'intervention terrain, même sans réseau · Itinéos</title>
@@ -19,8 +20,8 @@
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="Itinéos : du terrain au rapport signé, le soir même">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="preload" href="fonts/archivo.woff2" as="font" type="font/woff2" crossorigin="">
-<link rel="preload" href="fonts/ibm-plex-sans.woff2" as="font" type="font/woff2" crossorigin="">
+<link rel="preload" href="fonts/archivo.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/ibm-plex-sans.woff2" as="font" type="font/woff2" crossorigin>
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -448,7 +449,7 @@
               <div>Transmission vérifiée avec le télésurveilleur</div>
             </div>
             <div class="sign">
-              <svg width="150" height="40" viewBox="0 0 150 40" aria-hidden="true"><path d="M4 30c10-18 18-22 22-12s-4 16 4 8 12-22 18-14-2 18 8 10 10-12 18-8 6 8 14 2 14-10 24-6" fill="none" stroke="#14181F" stroke-width="2.2" stroke-linecap="round"></path></svg>
+              <svg width="150" height="40" viewBox="0 0 150 40" aria-hidden="true"><path d="M4 30c10-18 18-22 22-12s-4 16 4 8 12-22 18-14-2 18 8 10 10-12 18-8 6 8 14 2 14-10 24-6" fill="none" stroke="#14181F" stroke-width="2.2" stroke-linecap="round"/></svg>
               <small>Signature du client</small>
             </div>
           </div>
@@ -607,7 +608,7 @@
           <label>Formule
             <select id="calc-plan">
               <option value="25">Terrain (25 €)</option>
-              <option value="35" selected="">Sécurité (35 €)</option>
+              <option value="35" selected>Sécurité (35 €)</option>
               <option value="45">Groupe (45 €)</option>
             </select>
           </label>
@@ -718,18 +719,18 @@
         <a class="btn dark" href="tel:+33682011624">Appeler : 06 82 01 16 24</a>
       </div>
       <!-- Un lien « mailto » seul ne fait rien sans logiciel de messagerie (webmail) : on propose aussi Gmail, Outlook et la copie de l'adresse -->
-      <div class="demo-panel" id="demo-panel" hidden="">
+      <div class="demo-panel" id="demo-panel" hidden>
         <!-- Démonstration automatique : affichée seulement si le serveur l'accepte (clé posée), sinon l'e-mail seul -->
-        <form class="demo-form" id="demo-form" hidden="" novalidate="">
+        <form class="demo-form" id="demo-form" hidden novalidate>
           <label>Votre entreprise
-            <input type="text" name="companyName" autocomplete="organization" required="" minlength="2" maxlength="200">
+            <input type="text" name="companyName" autocomplete="organization" required minlength="2" maxlength="200">
           </label>
           <label>Votre e-mail professionnel
-            <input type="email" name="email" autocomplete="email" required="" maxlength="200">
+            <input type="email" name="email" autocomplete="email" required maxlength="200">
             <span class="hint">Le lien vers votre fiche arrive à cette adresse.</span>
           </label>
           <label>Votre fiche d'intervention ou bon de sortie
-            <input type="file" name="file" accept="application/pdf,image/jpeg,image/png,image/webp,image/*" required="">
+            <input type="file" name="file" accept="application/pdf,image/jpeg,image/png,image/webp,image/*" required>
             <span class="hint">PDF (10 pages au plus) ou photo bien à plat, 10 Mo au plus.</span>
           </label>
           <div class="demo-trap" aria-hidden="true"><label>Site web <input type="text" name="website" tabindex="-1" autocomplete="off"></label></div>
@@ -779,7 +780,7 @@
       <h3>Mentions légales</h3>
       <p><strong>Éditeur :</strong> Justin Simonetti EI (entrepreneur individuel), SIRET 828 806 364 00034, 25 Grande Rue, 89340 Villeblevin, France. Contact : <a href="mailto:justin.simonetti@itineos.fr">justin.simonetti@itineos.fr</a>, <a href="tel:+33682011624">06 82 01 16 24</a>. Directeur de la publication : Justin Simonetti.</p>
       <p><strong>Hébergeur :</strong> GitHub, Inc. (service GitHub Pages), 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, États-Unis. Nom de domaine enregistré chez IONOS SARL, 7 place de la Gare, BP 70109, 57200 Sarreguemines Cedex, France.</p>
-      <p><strong>Données personnelles :</strong> ce site n'utilise ni cookie, ni outil de mesure d'audience. Les e-mails que vous m'envoyez servent seulement à vous répondre. Démonstration automatique : le document que vous déposez, le nom de votre entreprise et votre e-mail sont envoyés au serveur d'Itinéos (app.itineos.fr), et le document est lu par l'API de Claude (Anthropic) pour reproduire la fiche. Pour bloquer les robots, le formulaire peut utiliser Friendly Captcha (sans cookie). Votre adresse IP n'est gardée que sous forme d'empreinte, pour limiter les envois. Tout est effacé au bout de 30 jours ; pour l'effacé plus tôt, écrivez-moi. Détails et droits : <a href="confidentialite.html">politique de confidentialité</a>.</p>
+      <p><strong>Données personnelles :</strong> ce site n'utilise ni cookie, ni outil de mesure d'audience. Les e-mails que vous m'envoyez servent seulement à vous répondre. Démonstration automatique : le document que vous déposez, le nom de votre entreprise et votre e-mail sont envoyés au serveur d'Itinéos (app.itineos.fr), et le document est lu par l'API de Claude (Anthropic) pour reproduire la fiche. Pour bloquer les robots, le formulaire peut utiliser Friendly Captcha (sans cookie). Votre adresse IP n'est gardée que sous forme d'empreinte, pour limiter les envois. Tout est effacé au bout de 30 jours ; pour l'effacer plus tôt, écrivez-moi. Détails et droits : <a href="confidentialite.html">politique de confidentialité</a>.</p>
       <p class="footlinks"><a href="garanties.html">Garanties</a> · <a href="references.html">Références</a> · <a href="etat.html">État du service</a> · <a href="confidentialite.html">Confidentialité</a> · © 2026 Itinéos</p>
     </div>
   </div>
@@ -938,6 +939,5 @@
   })();
 </script>
 
-
-
-</body></html>
+</body>
+</html>
